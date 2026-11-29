@@ -1,5 +1,5 @@
 {
-  "verifiedDate": "November 28, 2026",
+  "verifiedDate": "November 29, 2026",
   "events": [
     {
       "id": "auto-dwcs-dana-white-s-contender-series-season-10-week-10-2026-10-13",
@@ -177,7 +177,7 @@
       ]
     },
     {
-      "id": "auto-pfl-pfl-dubai-2026-2026-11-28",
+      "id": "auto-pfl-pfl-dubai-2026-2026-11-29",
       "source": "PFL",
       "sport": "MMA",
       "promotion": "PFL",
@@ -187,7 +187,7 @@
         "Babajami Manuwa"
       ],
       "stakes": "Official PFL card",
-      "startsAt": "2026-11-28T12:00:00.000Z",
+      "startsAt": "2026-11-29T12:00:00.000Z",
       "timeTba": true,
       "venue": "Venue TBA",
       "location": "Location TBA",
@@ -204,7 +204,7 @@
       ]
     },
     {
-      "id": "auto-pfl-pfl-san-juan-2027-2026-11-28",
+      "id": "auto-pfl-pfl-san-juan-2027-2026-11-29",
       "source": "PFL",
       "sport": "MMA",
       "promotion": "PFL",
@@ -214,7 +214,7 @@
         "Skye Falzon"
       ],
       "stakes": "Official PFL card",
-      "startsAt": "2026-11-28T12:00:00.000Z",
+      "startsAt": "2026-11-29T12:00:00.000Z",
       "timeTba": true,
       "venue": "Venue TBA",
       "location": "Location TBA",
@@ -227,44 +227,6 @@
       "detailsUrl": "https://pflmma.com/event/pfl-san-juan-2027",
       "bouts": [
         "Amanda Serrano vs Skye Falzon"
-      ]
-    },
-    {
-      "id": "auto-raf-raf15-2026-11-28",
-      "source": "RAF",
-      "sport": "Wrestling",
-      "promotion": "RAF",
-      "eventName": "RAF15: Cejudo vs Song",
-      "fighters": [
-        "Henry Cejudo",
-        "Song Yadong"
-      ],
-      "stakes": "Official Real American Freestyle card",
-      "startsAt": "2026-11-28T12:00:00.000Z",
-      "timeTba": true,
-      "venue": "Venue TBA",
-      "location": "Chicago, IL",
-      "watch": {
-        "provider": "FOX Nation",
-        "access": "Subscription",
-        "href": "https://nation.foxnews.com/real-american-freestyle-nation/",
-        "note": "Official RAF stream; regional availability may vary"
-      },
-      "detailsUrl": "https://www.realamericanfreestyle.com/events/raf15",
-      "bouts": [
-        "Henry Cejudo vs Song Yadong",
-        "Arman Tsarukyan vs Anthony Pettis",
-        "Kennedy Blades vs Alexis Gomez",
-        "Real Woods vs Sebastian Rivera",
-        "Sergio Pettis vs Cody Garbrandt",
-        "Roman Bravo-Young vs Matt Ramos",
-        "Chance Marsteller vs Akhmed Usmanov",
-        "Michael Caliendo vs Cesar Alvan",
-        "Geno Petriashvili vs Yonger Bastida",
-        "Haley Augello vs Miranda Maverick",
-        "Cayden Henschel vs Conor Beebe",
-        "Danny Sabatello vs Jacob Schultz",
-        "Clay Guida vs Lucas Valente"
       ]
     },
     {
@@ -740,42 +702,6 @@
       ]
     },
     {
-      "id": "auto-raf-raf16-2026-12-19",
-      "source": "RAF",
-      "sport": "Wrestling",
-      "promotion": "RAF",
-      "eventName": "RAF16: Chimaev vs Evans",
-      "fighters": [
-        "Khamzat Chimaev",
-        "Rashad Evans"
-      ],
-      "stakes": "Official Real American Freestyle card",
-      "startsAt": "2026-12-19T12:00:00.000Z",
-      "timeTba": true,
-      "venue": "Venue TBA",
-      "location": "Long Island, NY",
-      "watch": {
-        "provider": "FOX Nation",
-        "access": "Subscription",
-        "href": "https://nation.foxnews.com/real-american-freestyle-nation/",
-        "note": "Official RAF stream; regional availability may vary"
-      },
-      "detailsUrl": "https://www.realamericanfreestyle.com/events/raf16",
-      "bouts": [
-        "Khamzat Chimaev vs Rashad Evans",
-        "Bo Nickal vs Yoel Romero",
-        "Merab Dvalishvili vs Kenzo Biyong",
-        "Trent Hidlay vs Abdulrashid Sadulaev",
-        "Sean O'Malley vs Marlon Moraes",
-        "Zain Retherford vs Shamil Mamedov",
-        "Jimmie Rivera vs Raúl Rosas Jr.",
-        "Chris Foca vs Magomed Ramazanov",
-        "Quincy Monday vs David Baev",
-        "Jayden James vs Tajmuraz Salkazanov",
-        "Ridge Lovett vs Jacori Teemer"
-      ]
-    },
-    {
       "id": "auto-pfl-pfl-lyon-2026-2026-12-19",
       "source": "PFL",
       "sport": "MMA",
@@ -810,6 +736,42 @@
         "Zakaria Hamou vs Amin Bouazza",
         "Lorenzo Parente vs Stiven Shehu",
         "Mathilde Aschenbrenner vs Miracle Chipito"
+      ]
+    },
+    {
+      "id": "auto-raf-raf16-2026-12-20",
+      "source": "RAF",
+      "sport": "Wrestling",
+      "promotion": "RAF",
+      "eventName": "RAF16: Chimaev vs Evans",
+      "fighters": [
+        "Khamzat Chimaev",
+        "Rashad Evans"
+      ],
+      "stakes": "Official Real American Freestyle card",
+      "startsAt": "2026-12-20T01:00:00.000Z",
+      "venue": "Venue TBA",
+      "location": "Long Island, NY",
+      "watch": {
+        "provider": "FOX Nation",
+        "access": "Subscription",
+        "href": "https://nation.foxnews.com/real-american-freestyle-nation/",
+        "note": "Official RAF stream; regional availability may vary"
+      },
+      "detailsUrl": "https://www.realamericanfreestyle.com/events/raf16",
+      "bouts": [
+        "Khamzat Chimaev vs Rashad Evans",
+        "Bo Nickal vs Yoel Romero",
+        "Merab Dvalishvili vs Kenzo Biyong",
+        "Trent Hidlay vs Abdulrashid Sadulaev",
+        "Sean O'Malley vs Marlon Moraes",
+        "Zain Retherford vs Shamil Mamedov",
+        "Wyatt Hendrickson vs Geno Petriashvili",
+        "Jimmie Rivera vs Raúl Rosas Jr.",
+        "Chris Foca vs Magomed Ramazanov",
+        "Quincy Monday vs David Baev",
+        "Jayden James vs Tajmuraz Salkazanov",
+        "Ridge Lovett vs Jacori Teemer"
       ]
     },
     {
