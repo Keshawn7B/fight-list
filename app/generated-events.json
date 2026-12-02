@@ -1,5 +1,5 @@
 {
-  "verifiedDate": "December 1, 2026",
+  "verifiedDate": "December 2, 2026",
   "events": [
     {
       "id": "auto-dwcs-dana-white-s-contender-series-season-10-week-10-2026-10-13",
@@ -177,59 +177,6 @@
       ]
     },
     {
-      "id": "auto-pfl-pfl-dubai-2026-2026-12-01",
-      "source": "PFL",
-      "sport": "MMA",
-      "promotion": "PFL",
-      "eventName": "PFL Dubai",
-      "fighters": [
-        "Alistair Overeem",
-        "Babajami Manuwa"
-      ],
-      "stakes": "Official PFL card",
-      "startsAt": "2026-12-01T12:00:00.000Z",
-      "timeTba": true,
-      "venue": "Venue TBA",
-      "location": "Location TBA",
-      "watch": {
-        "provider": "ESPN App / ESPN",
-        "access": "Subscription",
-        "href": "https://www.espn.com/watch/",
-        "note": "U.S. listing; regional availability may vary"
-      },
-      "detailsUrl": "https://pflmma.com/event/pfl-dubai-2026",
-      "bouts": [
-        "Jahmal Harvey vs Craig Morgan",
-        "Alistair Overeem vs Babajami Manuwa"
-      ]
-    },
-    {
-      "id": "auto-pfl-pfl-san-juan-2027-2026-12-01",
-      "source": "PFL",
-      "sport": "MMA",
-      "promotion": "PFL",
-      "eventName": "PFL San Juan",
-      "fighters": [
-        "Amanda Serrano",
-        "Skye Falzon"
-      ],
-      "stakes": "Official PFL card",
-      "startsAt": "2026-12-01T12:00:00.000Z",
-      "timeTba": true,
-      "venue": "Venue TBA",
-      "location": "Location TBA",
-      "watch": {
-        "provider": "ESPN App / ESPN",
-        "access": "Subscription",
-        "href": "https://www.espn.com/watch/",
-        "note": "U.S. listing; regional availability may vary"
-      },
-      "detailsUrl": "https://pflmma.com/event/pfl-san-juan-2027",
-      "bouts": [
-        "Amanda Serrano vs Skye Falzon"
-      ]
-    },
-    {
       "id": "auto-one-one-samurai-6-2026-12-02",
       "source": "ONE",
       "sport": "Kickboxing",
@@ -252,6 +199,59 @@
       "detailsUrl": "https://www.onefc.com/events/one-samurai-6/",
       "bouts": [
         "Full card pending official announcement"
+      ]
+    },
+    {
+      "id": "auto-pfl-pfl-dubai-2026-2026-12-02",
+      "source": "PFL",
+      "sport": "MMA",
+      "promotion": "PFL",
+      "eventName": "PFL Dubai",
+      "fighters": [
+        "Alistair Overeem",
+        "Babajami Manuwa"
+      ],
+      "stakes": "Official PFL card",
+      "startsAt": "2026-12-02T12:00:00.000Z",
+      "timeTba": true,
+      "venue": "Venue TBA",
+      "location": "Location TBA",
+      "watch": {
+        "provider": "ESPN App / ESPN",
+        "access": "Subscription",
+        "href": "https://www.espn.com/watch/",
+        "note": "U.S. listing; regional availability may vary"
+      },
+      "detailsUrl": "https://pflmma.com/event/pfl-dubai-2026",
+      "bouts": [
+        "Jahmal Harvey vs Craig Morgan",
+        "Alistair Overeem vs Babajami Manuwa"
+      ]
+    },
+    {
+      "id": "auto-pfl-pfl-san-juan-2027-2026-12-02",
+      "source": "PFL",
+      "sport": "MMA",
+      "promotion": "PFL",
+      "eventName": "PFL San Juan",
+      "fighters": [
+        "Caroline Dubois",
+        "Stephanie Han"
+      ],
+      "stakes": "Official PFL card",
+      "startsAt": "2026-12-02T12:00:00.000Z",
+      "timeTba": true,
+      "venue": "Venue TBA",
+      "location": "Location TBA",
+      "watch": {
+        "provider": "ESPN App / ESPN",
+        "access": "Subscription",
+        "href": "https://www.espn.com/watch/",
+        "note": "U.S. listing; regional availability may vary"
+      },
+      "detailsUrl": "https://pflmma.com/event/pfl-san-juan-2027",
+      "bouts": [
+        "Caroline Dubois vs Stephanie Han"
       ]
     },
     {
@@ -624,6 +624,7 @@
         "Michel Soro vs George Liddard",
         "Josh Padley vs Moussa Gholam",
         "Ishmael Davis vs Junaid Bostan",
+        "Brandon Mosqueda vs Xu Can",
         "Leo Atang vs Mateus Munhoz De Penha"
       ]
     },
@@ -734,6 +735,7 @@
         "Bafode Gassama vs Coby Bradford",
         "Dean Garnett vs Bryce Meredith",
         "Brandon Brachet vs Adam Meskini",
+        "Ciarán Clarke vs Gocha Shainidze",
         "Zakaria Hamou vs Amin Bouazza",
         "Lorenzo Parente vs Stiven Shehu",
         "Mathilde Aschenbrenner vs Miracle Chipito"
@@ -773,7 +775,8 @@
         "Chris Foca vs Magomed Ramazanov",
         "David Baev vs Quincy Monday",
         "Tajmuraz Salkazanov vs Jayden James",
-        "Ridge Lovett vs Jacori Teemer"
+        "Ridge Lovett vs Jacori Teemer",
+        "Aljamain Sterling vs Juan Archuleta"
       ]
     },
     {
@@ -789,8 +792,8 @@
       "stakes": "Official Matchroom Boxing card",
       "startsAt": "2026-12-20T12:00:00.000Z",
       "timeTba": true,
-      "venue": "The Grand Arena",
-      "location": "The Grand Arena, Accra, Ghana",
+      "venue": "StateHouse Forecourt (Opposite Conference Centre) Accra",
+      "location": "StateHouse Forecourt (Opposite Conference Centre) Accra, Ghana",
       "watch": {
         "provider": "DAZN",
         "access": "Subscription",
@@ -960,10 +963,10 @@
       "source": "RAF",
       "sport": "Wrestling",
       "promotion": "RAF",
-      "eventName": "RAF17",
+      "eventName": "RAF17: Tsarukyan vs Cejudo",
       "fighters": [
-        "Card",
-        "To be announced"
+        "Arman Tsarukyan",
+        "Henry Cejudo"
       ],
       "stakes": "Official Real American Freestyle card",
       "startsAt": "2027-01-23T12:00:00.000Z",
@@ -978,7 +981,7 @@
       },
       "detailsUrl": "https://www.realamericanfreestyle.com/events/raf17",
       "bouts": [
-        "Matchups pending official announcement"
+        "Arman Tsarukyan vs Henry Cejudo"
       ]
     },
     {
@@ -1182,6 +1185,32 @@
       ]
     },
     {
+      "id": "auto-raf-raf18-2027-02-13",
+      "source": "RAF",
+      "sport": "Wrestling",
+      "promotion": "RAF",
+      "eventName": "RAF18",
+      "fighters": [
+        "Card",
+        "To be announced"
+      ],
+      "stakes": "Official Real American Freestyle card",
+      "startsAt": "2027-02-13T12:00:00.000Z",
+      "timeTba": true,
+      "venue": "Venue TBA",
+      "location": "Fresno, CA",
+      "watch": {
+        "provider": "FOX Nation",
+        "access": "Subscription",
+        "href": "https://nation.foxnews.com/real-american-freestyle-nation/",
+        "note": "Official RAF stream; regional availability may vary"
+      },
+      "detailsUrl": "https://www.realamericanfreestyle.com/events/raf18",
+      "bouts": [
+        "Matchups pending official announcement"
+      ]
+    },
+    {
       "id": "auto-bkfc-bkfc-99-sheffield-bonner-vs-franco-2027-02-13",
       "source": "BKFC",
       "sport": "Bare Knuckle",
@@ -1207,7 +1236,7 @@
       ]
     },
     {
-      "id": "auto-ufc-ufc-fight-night-february-13-2027-2027-02-13",
+      "id": "auto-ufc-ufc-fight-night-february-13-2027-2027-02-14",
       "source": "UFC",
       "sport": "MMA",
       "promotion": "UFC",
@@ -1217,7 +1246,7 @@
         "Nickal"
       ],
       "stakes": "Official UFC event",
-      "startsAt": "2027-02-13T22:00:00.000Z",
+      "startsAt": "2027-02-14T01:00:00.000Z",
       "venue": "Rocket Arena",
       "location": "Cleveland, OH, United States",
       "watch": {
