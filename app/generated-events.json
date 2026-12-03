@@ -1,5 +1,5 @@
 {
-  "verifiedDate": "December 2, 2026",
+  "verifiedDate": "December 3, 2026",
   "events": [
     {
       "id": "auto-dwcs-dana-white-s-contender-series-season-10-week-10-2026-10-13",
@@ -199,59 +199,6 @@
       "detailsUrl": "https://www.onefc.com/events/one-samurai-6/",
       "bouts": [
         "Full card pending official announcement"
-      ]
-    },
-    {
-      "id": "auto-pfl-pfl-dubai-2026-2026-12-02",
-      "source": "PFL",
-      "sport": "MMA",
-      "promotion": "PFL",
-      "eventName": "PFL Dubai",
-      "fighters": [
-        "Alistair Overeem",
-        "Babajami Manuwa"
-      ],
-      "stakes": "Official PFL card",
-      "startsAt": "2026-12-02T12:00:00.000Z",
-      "timeTba": true,
-      "venue": "Venue TBA",
-      "location": "Location TBA",
-      "watch": {
-        "provider": "ESPN App / ESPN",
-        "access": "Subscription",
-        "href": "https://www.espn.com/watch/",
-        "note": "U.S. listing; regional availability may vary"
-      },
-      "detailsUrl": "https://pflmma.com/event/pfl-dubai-2026",
-      "bouts": [
-        "Jahmal Harvey vs Craig Morgan",
-        "Alistair Overeem vs Babajami Manuwa"
-      ]
-    },
-    {
-      "id": "auto-pfl-pfl-san-juan-2027-2026-12-02",
-      "source": "PFL",
-      "sport": "MMA",
-      "promotion": "PFL",
-      "eventName": "PFL San Juan",
-      "fighters": [
-        "Caroline Dubois",
-        "Stephanie Han"
-      ],
-      "stakes": "Official PFL card",
-      "startsAt": "2026-12-02T12:00:00.000Z",
-      "timeTba": true,
-      "venue": "Venue TBA",
-      "location": "Location TBA",
-      "watch": {
-        "provider": "ESPN App / ESPN",
-        "access": "Subscription",
-        "href": "https://www.espn.com/watch/",
-        "note": "U.S. listing; regional availability may vary"
-      },
-      "detailsUrl": "https://pflmma.com/event/pfl-san-juan-2027",
-      "bouts": [
-        "Caroline Dubois vs Stephanie Han"
       ]
     },
     {
@@ -469,8 +416,8 @@
       },
       "detailsUrl": "https://pflmma.com/event/pflmena-12",
       "bouts": [
-        "Abdelkrim Zouad vs Badreddine Diani",
-        "Mohammad Fahmi vs Ylies Djiroun",
+        "Badreddine Diani vs Abdelkrim Zouad",
+        "Ylies Djiroun vs Mohammad Fahmi",
         "Elias Boudegzdame vs Mehdi Saadi",
         "Ahmed Albrahim vs Hassan Ahmed Moustafa",
         "Malik Basahel vs Ahmed Taha",
@@ -981,7 +928,8 @@
       },
       "detailsUrl": "https://www.realamericanfreestyle.com/events/raf17",
       "bouts": [
-        "Arman Tsarukyan vs Henry Cejudo"
+        "Arman Tsarukyan vs Henry Cejudo",
+        "Parker Keckeisen vs Levi Haines"
       ]
     },
     {
