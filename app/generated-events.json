@@ -252,39 +252,6 @@
       ]
     },
     {
-      "id": "auto-matchroom-walker-vs-rocha-2026-12-05",
-      "source": "Matchroom",
-      "sport": "Boxing",
-      "promotion": "Matchroom",
-      "eventName": "Walker vs Rocha",
-      "fighters": [
-        "Conah Walker",
-        "Alexis Rocha"
-      ],
-      "stakes": "Official Matchroom Boxing card",
-      "startsAt": "2026-12-05T12:00:00.000Z",
-      "timeTba": true,
-      "venue": "Civic Hall",
-      "location": "Civic Hall, Wolverhampton, UK",
-      "watch": {
-        "provider": "DAZN",
-        "access": "Subscription",
-        "href": "https://www.dazn.com/",
-        "note": "Official Matchroom broadcaster; regional availability may vary"
-      },
-      "detailsUrl": "https://www.matchroomboxing.com/events/walker-vs-rocha/",
-      "bouts": [
-        "Conah Walker vs Alexis Rocha",
-        "Galal Yafai vs Eduardo Ajito",
-        "Tiah Mai Ayton vs Tori-Ellis Willetts",
-        "William Crolla vs Billy Stanbury",
-        "Pat McCormack vs Kevin Zarate",
-        "Connor Mitchell vs Fernando Morillo",
-        "Harley Burrows vs Giulio Fiorillo",
-        "Louie Ward vs James Francis"
-      ]
-    },
-    {
       "id": "auto-ufc-ufc-fight-night-december-05-2026-2026-12-05",
       "source": "UFC",
       "sport": "MMA",
