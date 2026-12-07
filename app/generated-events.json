@@ -1,5 +1,5 @@
 {
-  "verifiedDate": "December 6, 2026",
+  "verifiedDate": "December 7, 2026",
   "events": [
     {
       "id": "auto-dwcs-dana-white-s-contender-series-season-10-week-10-2026-10-13",
@@ -249,31 +249,6 @@
       "detailsUrl": "https://www.onefc.com/events/one-friday-fights-181/",
       "bouts": [
         "Full card pending official announcement"
-      ]
-    },
-    {
-      "id": "auto-ufc-ufc-fight-night-december-05-2026-2026-12-05",
-      "source": "UFC",
-      "sport": "MMA",
-      "promotion": "UFC",
-      "eventName": "UFC Fight Night: Adesanya vs Kopylov",
-      "fighters": [
-        "Adesanya",
-        "Kopylov"
-      ],
-      "stakes": "Official UFC event",
-      "startsAt": "2026-12-05T18:00:00.000Z",
-      "venue": "The Venue",
-      "location": "Riyadh, Saudi Arabia",
-      "watch": {
-        "provider": "Paramount+",
-        "access": "Subscription",
-        "href": "https://www.ufc.com/watch/schedule",
-        "note": "U.S. listing; availability varies by country"
-      },
-      "detailsUrl": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
-      "bouts": [
-        "Adesanya vs Kopylov"
       ]
     },
     {
@@ -1304,6 +1279,31 @@
       "detailsUrl": "https://www.bkfc.com/events/knucklemania-vii",
       "bouts": [
         "Fights to be announced by BKFC"
+      ]
+    },
+    {
+      "id": "auto-ufc-ufc-fight-night-february-27-2027-2027-02-28",
+      "source": "UFC",
+      "sport": "MMA",
+      "promotion": "UFC",
+      "eventName": "UFC Fight Night: TBD vs TBD",
+      "fighters": [
+        "Card",
+        "To be announced"
+      ],
+      "stakes": "Official UFC event",
+      "startsAt": "2027-02-28T01:00:00.000Z",
+      "venue": "Meta APEX",
+      "location": "Las Vegas, NV, United States",
+      "watch": {
+        "provider": "Paramount+",
+        "access": "Subscription",
+        "href": "https://www.ufc.com/watch/schedule",
+        "note": "U.S. listing; availability varies by country"
+      },
+      "detailsUrl": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
+      "bouts": [
+        "Full card pending official announcement"
       ]
     },
     {
