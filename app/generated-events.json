@@ -413,8 +413,8 @@
       "promotion": "PFL",
       "eventName": "PFL Africa: Kigali",
       "fighters": [
-        "Boule Godogo",
-        "Ridouan Errami"
+        "Bilal Lamkhanat",
+        "Isaac Omeda"
       ],
       "stakes": "Official PFL card",
       "startsAt": "2026-12-12T12:00:00.000Z",
@@ -430,10 +430,18 @@
       "detailsUrl": "https://pflmma.com/event/pfl-africa-kigali-2026",
       "bouts": [
         "Shido Boris Esperança vs David Samuel",
+        "Patrick Ocheme vs Hussain Al Kurdi",
         "Dwight Joseph vs Raphael Uchegbu",
         "Juliet Ukah vs Benita Van Rooij",
+        "Justin Clarke vs Kevin Odongo Ochieno",
+        "Jordan Fongno vs Emmanuel Lamptey",
+        "Rivaldo Pereira vs Mouhamed Tafsir Ba",
         "Felista Mugo vs Sephora Kiala",
-        "Boule Godogo vs Ridouan Errami"
+        "Dona Salim Zigui vs Berci Noel Moufouha",
+        "Boule Godogo vs Ridouan Errami",
+        "Yahaya Yahuza vs Eslam Abdelbaset",
+        "Cornel Thompson vs Dieye Mor",
+        "Bilal Lamkhanat vs Isaac Omeda"
       ]
     },
     {
@@ -598,6 +606,7 @@
         "Baris Adiguzel vs Jack Cartwright",
         "Bafode Gassama vs Coby Bradford",
         "Dean Garnett vs Bryce Meredith",
+        "Mauricio Partida vs Luciano Pereira",
         "Brandon Brachet vs Adam Meskini",
         "Ciarán Clarke vs Gocha Shainidze",
         "Zakaria Hamou vs Amin Bouazza",
