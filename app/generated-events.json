@@ -277,44 +277,6 @@
       ]
     },
     {
-      "id": "auto-pfl-pfl-africa-kigali-2026-2026-12-12",
-      "source": "PFL",
-      "sport": "MMA",
-      "promotion": "PFL",
-      "eventName": "PFL Africa: Kigali",
-      "fighters": [
-        "Bilal Lamkhanat",
-        "Isaac Omeda"
-      ],
-      "stakes": "Official PFL card",
-      "startsAt": "2026-12-12T12:00:00.000Z",
-      "timeTba": true,
-      "venue": "BK Arena",
-      "location": "Kigali, Rwanda",
-      "watch": {
-        "provider": "ESPN App / ESPN",
-        "access": "Subscription",
-        "href": "https://www.espn.com/watch/",
-        "note": "U.S. listing; regional availability may vary"
-      },
-      "detailsUrl": "https://pflmma.com/event/pfl-africa-kigali-2026",
-      "bouts": [
-        "Shido Boris Esperança vs David Samuel",
-        "Patrick Ocheme vs Hussain Al Kurdi",
-        "Dwight Joseph vs Raphael Uchegbu",
-        "Juliet Ukah vs Benita Van Rooij",
-        "Justin Clarke vs Kevin Odongo Ochieno",
-        "Jordan Fongno vs Emmanuel Lamptey",
-        "Rivaldo Pereira vs Mouhamed Tafsir Ba",
-        "Felista Mugo vs Sephora Kiala",
-        "Dona Salim Zigui vs Berci Noel Moufouha",
-        "Boule Godogo vs Ridouan Errami",
-        "Yahaya Yahuza vs Eslam Abdelbaset",
-        "Cornel Thompson vs Dieye Mor",
-        "Bilal Lamkhanat vs Isaac Omeda"
-      ]
-    },
-    {
       "id": "auto-matchroom-bivol-vs-smith-2026-12-12",
       "source": "Matchroom",
       "sport": "Boxing",
