@@ -1,5 +1,5 @@
 {
-  "verifiedDate": "December 11, 2026",
+  "verifiedDate": "December 12, 2026",
   "events": [
     {
       "id": "auto-dwcs-dana-white-s-contender-series-season-10-week-10-2026-10-13",
@@ -252,40 +252,6 @@
       ]
     },
     {
-      "id": "auto-matchroom-diaz-vs-chaves-2026-12-10",
-      "source": "Matchroom",
-      "sport": "Boxing",
-      "promotion": "Matchroom",
-      "eventName": "Diaz vs Chaves",
-      "fighters": [
-        "Christopher Diaz",
-        "Alan Chaves"
-      ],
-      "stakes": "Official Matchroom Boxing card",
-      "startsAt": "2026-12-10T12:00:00.000Z",
-      "timeTba": true,
-      "venue": "Caribe Royale",
-      "location": "Caribe Royale, Orlando, Florida, USA",
-      "watch": {
-        "provider": "DAZN",
-        "access": "Subscription",
-        "href": "https://www.dazn.com/",
-        "note": "Official Matchroom broadcaster; regional availability may vary"
-      },
-      "detailsUrl": "https://www.matchroomboxing.com/events/diaz-vs-chaves/",
-      "bouts": [
-        "Christopher Diaz vs Alan Chaves",
-        "Angel Barrientes vs Alex Vallecillo",
-        "Roberto Rivera vs Jeremy Adorno",
-        "Quincey Williams vs Eric Sanchez",
-        "Brandon Ortiz vs Martel Washpun",
-        "Kelvin Davis vs Arnold Gonzalez",
-        "Julio Solis vs Malik Lewis",
-        "Pedro Veitia vs Willie Jones",
-        "Keon Davis vs Jesus Arturo Ibarra"
-      ]
-    },
-    {
       "id": "auto-one-one-friday-fights-182-2026-12-11",
       "source": "ONE",
       "sport": "Muay Thai",
@@ -308,102 +274,6 @@
       "detailsUrl": "https://www.onefc.com/events/one-friday-fights-182/",
       "bouts": [
         "Full card pending official announcement"
-      ]
-    },
-    {
-      "id": "auto-pfl-pflmena-12-2026-12-11",
-      "source": "PFL",
-      "sport": "MMA",
-      "promotion": "PFL",
-      "eventName": "PFL Mena 12",
-      "fighters": [
-        "Zamzam Al-Hammadi",
-        "Lilia Osmani"
-      ],
-      "stakes": "Official PFL card",
-      "startsAt": "2026-12-11T12:00:00.000Z",
-      "timeTba": true,
-      "venue": "Dhahran Expo",
-      "location": "Khobar, Saudi Arabia",
-      "watch": {
-        "provider": "ESPN App / ESPN",
-        "access": "Subscription",
-        "href": "https://www.espn.com/watch/",
-        "note": "U.S. listing; regional availability may vary"
-      },
-      "detailsUrl": "https://pflmma.com/event/pflmena-12",
-      "bouts": [
-        "Badreddine Diani vs Abdelkrim Zouad",
-        "Ylies Djiroun vs Mohammad Fahmi",
-        "Elias Boudegzdame vs Mehdi Saadi",
-        "Ahmed Albrahim vs Hassan Ahmed Moustafa",
-        "Malik Basahel vs Ahmed Taha",
-        "Talal Alqallaf vs Moaaz Altadmori",
-        "Fatima Al Ammari vs Anna Wakim",
-        "Hamad Marhoon vs Ayoub Grimes",
-        "Zamzam Al-Hammadi vs Lilia Osmani"
-      ]
-    },
-    {
-      "id": "auto-matchroom-fury-vs-joshua-2026-12-11",
-      "source": "Matchroom",
-      "sport": "Boxing",
-      "promotion": "Matchroom",
-      "eventName": "Fury vs Joshua",
-      "fighters": [
-        "Tyson Fury",
-        "Anthony Joshua"
-      ],
-      "stakes": "Official Matchroom Boxing card",
-      "startsAt": "2026-12-11T12:00:00.000Z",
-      "timeTba": true,
-      "venue": "Principality Stadium",
-      "location": "Principality Stadium, Cardiff, UK",
-      "watch": {
-        "provider": "DAZN",
-        "access": "Subscription",
-        "href": "https://www.dazn.com/",
-        "note": "Official Matchroom broadcaster; regional availability may vary"
-      },
-      "detailsUrl": "https://www.matchroomboxing.com/events/fury-vs-joshua/",
-      "bouts": [
-        "Tyson Fury vs Anthony Joshua",
-        "Deontay Wilder vs Martin Bakole",
-        "Moses Jolly vs Igor Adiel Macedo",
-        "Da'Mazion Vanhouter vs Michael Essomba",
-        "Joe Cordina vs Mauricio Lara",
-        "Hayato Tsutsumi vs Victor Pasillas",
-        "Reito Tsutsumi vs Muheeb Fazeldin",
-        "Constantino Nanga vs Lerrone Richards",
-        "Mikie Tallon vs Sean Bruce",
-        "Mohammed Alakel vs Rogger Rivera",
-        "Odel Kamara vs Patrik Matejcek",
-        "Roman Fury vs Adam Kolarik"
-      ]
-    },
-    {
-      "id": "auto-bkfc-bkfc-hollywood-3-2026-12-12",
-      "source": "BKFC",
-      "sport": "Bare Knuckle",
-      "promotion": "BKFC",
-      "eventName": "BKFC 97 Hollywood Henry Vs Collard",
-      "fighters": [
-        "Henry",
-        "Collard"
-      ],
-      "stakes": "Official BKFC card",
-      "startsAt": "2026-12-12T00:00:00.000Z",
-      "venue": "Venue TBA",
-      "location": "Location TBA",
-      "watch": {
-        "provider": "BKFC+ / Fubo Sports",
-        "access": "Subscription",
-        "href": "https://watch.bkfc.com/",
-        "note": "Official BKFC stream; regional options may vary"
-      },
-      "detailsUrl": "https://www.bkfc.com/events/bkfc-hollywood-3",
-      "bouts": [
-        "Henry vs Collard"
       ]
     },
     {
@@ -1274,7 +1144,7 @@
       "source": "BKFC",
       "sport": "Bare Knuckle",
       "promotion": "BKFC",
-      "eventName": "Knucklemania Vii",
+      "eventName": "BKFC Knucklemania Vii",
       "fighters": [
         "Card",
         "To be announced"
