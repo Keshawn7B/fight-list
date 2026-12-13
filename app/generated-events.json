@@ -1,5 +1,5 @@
 {
-  "verifiedDate": "December 12, 2026",
+  "verifiedDate": "December 13, 2026",
   "events": [
     {
       "id": "auto-dwcs-dana-white-s-contender-series-season-10-week-10-2026-10-13",
@@ -274,62 +274,6 @@
       "detailsUrl": "https://www.onefc.com/events/one-friday-fights-182/",
       "bouts": [
         "Full card pending official announcement"
-      ]
-    },
-    {
-      "id": "auto-matchroom-bivol-vs-smith-2026-12-12",
-      "source": "Matchroom",
-      "sport": "Boxing",
-      "promotion": "Matchroom",
-      "eventName": "Bivol vs Smith",
-      "fighters": [
-        "Dmitry Bivol",
-        "Callum Smith"
-      ],
-      "stakes": "Official Matchroom Boxing card",
-      "startsAt": "2026-12-12T12:00:00.000Z",
-      "timeTba": true,
-      "venue": "UMMC Arena",
-      "location": "UMMC Arena, Yekaterinburg, Russia",
-      "watch": {
-        "provider": "DAZN",
-        "access": "Subscription",
-        "href": "https://www.dazn.com/",
-        "note": "Official Matchroom broadcaster; regional availability may vary"
-      },
-      "detailsUrl": "https://www.matchroomboxing.com/events/bivol-vs-smith/",
-      "bouts": [
-        "Dmitry Bivol vs Callum Smith"
-      ]
-    },
-    {
-      "id": "auto-matchroom-monte-carlo-showdown-vii-2026-12-12",
-      "source": "Matchroom",
-      "sport": "Boxing",
-      "promotion": "Matchroom",
-      "eventName": "Monte Carlo Showdown VII",
-      "fighters": [
-        "Michel Soro",
-        "George Liddard"
-      ],
-      "stakes": "Official Matchroom Boxing card",
-      "startsAt": "2026-12-12T12:00:00.000Z",
-      "timeTba": true,
-      "venue": "Salle des Étoiles",
-      "location": "Salle des Étoiles, Monte Carlo, Monaco",
-      "watch": {
-        "provider": "DAZN",
-        "access": "Subscription",
-        "href": "https://www.dazn.com/",
-        "note": "Official Matchroom broadcaster; regional availability may vary"
-      },
-      "detailsUrl": "https://www.matchroomboxing.com/events/monte-carlo-showdown-vii/",
-      "bouts": [
-        "Michel Soro vs George Liddard",
-        "Josh Padley vs Moussa Gholam",
-        "Ishmael Davis vs Junaid Bostan",
-        "Brandon Mosqueda vs Xu Can",
-        "Leo Atang vs Mateus Munhoz De Penha"
       ]
     },
     {
@@ -783,7 +727,7 @@
         "Kape"
       ],
       "stakes": "Official UFC event",
-      "startsAt": "2027-01-31T02:00:00.000Z",
+      "startsAt": "2027-01-31T01:00:00.000Z",
       "venue": "Scotiabank Arena",
       "location": "Toronto, ON, Canada",
       "watch": {
@@ -1026,7 +970,7 @@
       ]
     },
     {
-      "id": "auto-ufc-ufc-337-2027-02-20",
+      "id": "auto-ufc-ufc-337-2027-02-21",
       "source": "UFC",
       "sport": "MMA",
       "promotion": "UFC",
@@ -1036,7 +980,7 @@
         "To be announced"
       ],
       "stakes": "Official UFC event",
-      "startsAt": "2027-02-20T22:00:00.000Z",
+      "startsAt": "2027-02-21T01:00:00.000Z",
       "venue": "Kia Center",
       "location": "Orlando, FL, United States",
       "watch": {
@@ -1197,6 +1141,31 @@
         "note": "Official stream; regional availability may vary"
       },
       "detailsUrl": "https://www.onefc.com/events/onefightnight53/",
+      "bouts": [
+        "Full card pending official announcement"
+      ]
+    },
+    {
+      "id": "auto-ufc-ufc-fight-night-march-06-2027-2027-03-07",
+      "source": "UFC",
+      "sport": "MMA",
+      "promotion": "UFC",
+      "eventName": "UFC Fight Night: TBD vs TBD",
+      "fighters": [
+        "Card",
+        "To be announced"
+      ],
+      "stakes": "Official UFC event",
+      "startsAt": "2027-03-07T01:00:00.000Z",
+      "venue": "Meta APEX",
+      "location": "Las Vegas, NV, United States",
+      "watch": {
+        "provider": "Paramount+",
+        "access": "Subscription",
+        "href": "https://www.ufc.com/watch/schedule",
+        "note": "U.S. listing; availability varies by country"
+      },
+      "detailsUrl": "https://www.ufc.com/event/ufc-fight-night-march-06-2027",
       "bouts": [
         "Full card pending official announcement"
       ]
