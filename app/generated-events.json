@@ -1,5 +1,5 @@
 {
-  "verifiedDate": "December 13, 2026",
+  "verifiedDate": "December 14, 2026",
   "events": [
     {
       "id": "auto-dwcs-dana-white-s-contender-series-season-10-week-10-2026-10-13",
@@ -865,6 +865,7 @@
       "detailsUrl": "https://www.realamericanfreestyle.com/events/raf18",
       "bouts": [
         "Merab Dvalishvili vs Demetrious Johnson",
+        "Ciryl Gane vs Cain Velasquez",
         "Julianna Peña vs Cris Cyborg",
         "Kennedy Blades vs Aspen Ladd"
       ]
@@ -974,10 +975,10 @@
       "source": "UFC",
       "sport": "MMA",
       "promotion": "UFC",
-      "eventName": "UFC 337: TBD vs TBD",
+      "eventName": "UFC 337: Strickland vs Imavov",
       "fighters": [
-        "Card",
-        "To be announced"
+        "Strickland",
+        "Imavov"
       ],
       "stakes": "Official UFC event",
       "startsAt": "2027-02-21T01:00:00.000Z",
@@ -991,7 +992,7 @@
       },
       "detailsUrl": "https://www.ufc.com/event/ufc-337",
       "bouts": [
-        "Full card pending official announcement"
+        "Strickland vs Imavov"
       ]
     },
     {
