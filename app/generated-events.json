@@ -108,8 +108,8 @@
       "promotion": "PFL",
       "eventName": "PFL Lyon",
       "fighters": [
-        "Card",
-        "To be announced"
+        "Mathilde Aschenbrenner",
+        "Miracle Chipito"
       ],
       "stakes": "Official PFL card",
       "startsAt": "2026-12-19T16:00:00.000Z",
@@ -124,7 +124,20 @@
       },
       "detailsUrl": "https://pflmma.com/event/pfl-lyon-2026",
       "bouts": [
-        "Full matchups on the official PFL card"
+        "Taylor Lapilus vs Mitch McKee",
+        "Boris Atangana vs Bryan Battle",
+        "Abdoul Abdouraguimov vs Andreeas Binder",
+        "Oualy Tandia vs Alex Lohoré",
+        "Fabian Edwards vs Ilian Bouafia",
+        "Baris Adiguzel vs Jack Cartwright",
+        "Bafode Gassama vs Coby Bradford",
+        "Dean Garnett vs Bryce Meredith",
+        "Mauricio Partida vs Luciano Pereira",
+        "Brandon Brachet vs Adam Meskini",
+        "Ciarán Clarke vs Gocha Shainidze",
+        "Zakaria Hamou vs Amin Bouazza",
+        "Lorenzo Parente vs Stiven Shehu",
+        "Mathilde Aschenbrenner vs Miracle Chipito"
       ]
     },
     {
