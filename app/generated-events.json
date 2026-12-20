@@ -116,44 +116,6 @@
       ]
     },
     {
-      "id": "auto-raf-raf16-2026-12-20",
-      "source": "RAF",
-      "sport": "Wrestling",
-      "promotion": "RAF",
-      "eventName": "RAF16: Chimaev vs Evans",
-      "fighters": [
-        "Khamzat Chimaev",
-        "Rashad Evans"
-      ],
-      "stakes": "Official Real American Freestyle card",
-      "startsAt": "2026-12-20T01:00:00.000Z",
-      "venue": "Venue TBA",
-      "location": "Long Island, NY",
-      "watch": {
-        "provider": "FOX Nation",
-        "access": "Subscription",
-        "href": "https://nation.foxnews.com/real-american-freestyle-nation/",
-        "note": "Official RAF stream; regional availability may vary"
-      },
-      "detailsUrl": "https://www.realamericanfreestyle.com/events/raf16",
-      "bouts": [
-        "Khamzat Chimaev vs Rashad Evans",
-        "Bo Nickal vs Yoel Romero",
-        "Merab Dvalishvili vs Kenzo Biyong",
-        "Real Woods vs Vito Arujau",
-        "Abdulrashid Sadulaev vs Trent Hidlay",
-        "Sean O'Malley vs Marlon Moraes",
-        "Zain Retherford vs Shamil Mamedov",
-        "Wyatt Hendrickson vs Geno Petriashvili",
-        "Jimmie Rivera vs Raúl Rosas Jr.",
-        "Chris Foca vs Magomed Ramazanov",
-        "Quincy Monday vs David Baev",
-        "Jayden James vs Tajmuraz Salkazanov",
-        "Ridge Lovett vs Jacori Teemer",
-        "Aljamain Sterling vs Juan Archuleta"
-      ]
-    },
-    {
       "id": "auto-matchroom-miller-vs-yoka-2026-12-20",
       "source": "Matchroom",
       "sport": "Boxing",
@@ -258,41 +220,6 @@
       ]
     },
     {
-      "id": "auto-raf-raf17-2027-01-23",
-      "source": "RAF",
-      "sport": "Wrestling",
-      "promotion": "RAF",
-      "eventName": "RAF17: Tsarukyan vs Cejudo",
-      "fighters": [
-        "Arman Tsarukyan",
-        "Henry Cejudo"
-      ],
-      "stakes": "Official Real American Freestyle card",
-      "startsAt": "2027-01-23T12:00:00.000Z",
-      "timeTba": true,
-      "venue": "Venue TBA",
-      "location": "Charlotte, NC",
-      "watch": {
-        "provider": "FOX Nation",
-        "access": "Subscription",
-        "href": "https://nation.foxnews.com/real-american-freestyle-nation/",
-        "note": "Official RAF stream; regional availability may vary"
-      },
-      "detailsUrl": "https://www.realamericanfreestyle.com/events/raf17",
-      "bouts": [
-        "Arman Tsarukyan vs Henry Cejudo",
-        "Parker Keckeisen vs Levi Haines",
-        "Thomas Gilman vs Zelimkhan Abakarov",
-        "Kyle Dake vs Abubakr Abakarov",
-        "Johnni DiJulius vs Darrion Caldwell",
-        "Chris Weidman vs Brendan Allen",
-        "Lucia Yepez vs Victoria Anthony",
-        "Abdulrashid Sadulaev vs Stephen Buchanan",
-        "Umar Nurmagomedov vs Farid Basharat",
-        "Austin O'Connor vs Pat Lugo"
-      ]
-    },
-    {
       "id": "auto-ufc-ufc-fight-night-january-23-2027-2027-01-24",
       "source": "UFC",
       "sport": "MMA",
@@ -315,6 +242,40 @@
       "detailsUrl": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
       "bouts": [
         "Brady vs Bonfim"
+      ]
+    },
+    {
+      "id": "auto-raf-raf17-2027-01-24",
+      "source": "RAF",
+      "sport": "Wrestling",
+      "promotion": "RAF",
+      "eventName": "RAF17: Tsarukyan vs Cejudo",
+      "fighters": [
+        "Arman Tsarukyan",
+        "Henry Cejudo"
+      ],
+      "stakes": "Official Real American Freestyle card",
+      "startsAt": "2027-01-24T01:00:00.000Z",
+      "venue": "Venue TBA",
+      "location": "Charlotte, NC",
+      "watch": {
+        "provider": "FOX Nation",
+        "access": "Subscription",
+        "href": "https://nation.foxnews.com/real-american-freestyle-nation/",
+        "note": "Official RAF stream; regional availability may vary"
+      },
+      "detailsUrl": "https://www.realamericanfreestyle.com/events/raf17",
+      "bouts": [
+        "Arman Tsarukyan vs Henry Cejudo",
+        "Parker Keckeisen vs Levi Haines",
+        "Thomas Gilman vs Zelimkhan Abakarov",
+        "Kyle Dake vs Abubakr Abakarov",
+        "Johnni DiJulius vs Darrion Caldwell",
+        "Chris Weidman vs Brendan Allen",
+        "Lucia Yepez vs Victoria Anthony",
+        "Abdulrashid Sadulaev vs Stephen Buchanan",
+        "Umar Nurmagomedov vs Farid Basharat",
+        "Austin O'Connor vs Pat Lugo"
       ]
     },
     {
