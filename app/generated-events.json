@@ -52,31 +52,6 @@
       ]
     },
     {
-      "id": "auto-one-onefightnight50-2026-12-19",
-      "source": "ONE",
-      "sport": "MMA",
-      "promotion": "ONE",
-      "eventName": "ONE Fight Night 50: Bravo Vs. Kouyate",
-      "fighters": [
-        "Bravo",
-        "Kouyate"
-      ],
-      "stakes": "Official ONE Championship card",
-      "startsAt": "2026-12-19T02:00:00.000Z",
-      "venue": "Venue TBA",
-      "location": "Location TBA",
-      "watch": {
-        "provider": "Prime Video",
-        "access": "Included",
-        "href": "https://www.primevideo.com/",
-        "note": "Official stream; regional availability may vary"
-      },
-      "detailsUrl": "https://www.onefc.com/events/onefightnight50/",
-      "bouts": [
-        "Bravo vs Kouyate"
-      ]
-    },
-    {
       "id": "auto-pfl-pfl-lyon-2026-2026-12-19",
       "source": "PFL",
       "sport": "MMA",
