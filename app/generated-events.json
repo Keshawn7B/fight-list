@@ -227,6 +227,7 @@
       "detailsUrl": "https://www.realamericanfreestyle.com/events/raf17",
       "bouts": [
         "Arman Tsarukyan vs Henry Cejudo",
+        "Wyatt Hendrickson vs Kyle Snyder",
         "Parker Keckeisen vs Levi Haines",
         "Thomas Gilman vs Zelimkhan Abakarov",
         "Kyle Dake vs Abubakr Abakarov",
@@ -235,7 +236,8 @@
         "Lucia Yepez vs Victoria Anthony",
         "Abdulrashid Sadulaev vs Stephen Buchanan",
         "Umar Nurmagomedov vs Farid Basharat",
-        "Austin O'Connor vs Pat Lugo"
+        "Austin O'Connor vs Pat Lugo",
+        "Tommy McMillen vs Tony Ferguson"
       ]
     },
     {
@@ -1644,6 +1646,181 @@
       ]
     },
     {
+      "id": "auto-one-the-inner-circle-61-2027-06-04",
+      "source": "ONE",
+      "sport": "MMA",
+      "promotion": "ONE",
+      "eventName": "The Inner Circle 61",
+      "fighters": [
+        "Card",
+        "To be announced"
+      ],
+      "stakes": "Official ONE Championship card",
+      "startsAt": "2027-06-04T11:30:00.000Z",
+      "venue": "Lumpinee Stadium",
+      "location": "Bangkok",
+      "watch": {
+        "provider": "Prime Video",
+        "access": "Included",
+        "href": "https://www.primevideo.com/",
+        "note": "Official stream; regional availability may vary"
+      },
+      "detailsUrl": "https://www.onefc.com/events/the-inner-circle-61/",
+      "bouts": [
+        "Full card pending official announcement"
+      ]
+    },
+    {
+      "id": "auto-one-one-friday-fights-201-2-2027-06-04",
+      "source": "ONE",
+      "sport": "Muay Thai",
+      "promotion": "ONE",
+      "eventName": "ONE Friday Fights 201",
+      "fighters": [
+        "Card",
+        "To be announced"
+      ],
+      "stakes": "Official ONE Championship card",
+      "startsAt": "2027-06-04T13:30:00.000Z",
+      "venue": "Lumpinee Stadium",
+      "location": "Bangkok",
+      "watch": {
+        "provider": "Live.ONE / ONE YouTube",
+        "access": "Free",
+        "href": "https://live.onefc.com/",
+        "note": "Official stream; regional availability may vary"
+      },
+      "detailsUrl": "https://www.onefc.com/events/one-friday-fights-201-2/",
+      "bouts": [
+        "Full card pending official announcement"
+      ]
+    },
+    {
+      "id": "auto-one-the-inner-circle-62-2027-06-11",
+      "source": "ONE",
+      "sport": "MMA",
+      "promotion": "ONE",
+      "eventName": "The Inner Circle 62",
+      "fighters": [
+        "Card",
+        "To be announced"
+      ],
+      "stakes": "Official ONE Championship card",
+      "startsAt": "2027-06-11T11:30:00.000Z",
+      "venue": "Lumpinee Stadium",
+      "location": "Bangkok",
+      "watch": {
+        "provider": "Prime Video",
+        "access": "Included",
+        "href": "https://www.primevideo.com/",
+        "note": "Official stream; regional availability may vary"
+      },
+      "detailsUrl": "https://www.onefc.com/events/the-inner-circle-62/",
+      "bouts": [
+        "Full card pending official announcement"
+      ]
+    },
+    {
+      "id": "auto-one-one-friday-fights-202-2027-06-11",
+      "source": "ONE",
+      "sport": "Muay Thai",
+      "promotion": "ONE",
+      "eventName": "ONE Friday Fights 202",
+      "fighters": [
+        "Card",
+        "To be announced"
+      ],
+      "stakes": "Official ONE Championship card",
+      "startsAt": "2027-06-11T13:30:00.000Z",
+      "venue": "Lumpinee Stadium",
+      "location": "Bangkok",
+      "watch": {
+        "provider": "Live.ONE / ONE YouTube",
+        "access": "Free",
+        "href": "https://live.onefc.com/",
+        "note": "Official stream; regional availability may vary"
+      },
+      "detailsUrl": "https://www.onefc.com/events/one-friday-fights-202/",
+      "bouts": [
+        "Full card pending official announcement"
+      ]
+    },
+    {
+      "id": "auto-one-the-inner-circle-63-2027-06-18",
+      "source": "ONE",
+      "sport": "MMA",
+      "promotion": "ONE",
+      "eventName": "The Inner Circle 63",
+      "fighters": [
+        "Card",
+        "To be announced"
+      ],
+      "stakes": "Official ONE Championship card",
+      "startsAt": "2027-06-18T11:30:00.000Z",
+      "venue": "Lumpinee Stadium",
+      "location": "Bangkok",
+      "watch": {
+        "provider": "Prime Video",
+        "access": "Included",
+        "href": "https://www.primevideo.com/",
+        "note": "Official stream; regional availability may vary"
+      },
+      "detailsUrl": "https://www.onefc.com/events/the-inner-circle-63/",
+      "bouts": [
+        "Full card pending official announcement"
+      ]
+    },
+    {
+      "id": "auto-one-one-friday-fights-203-2027-06-18",
+      "source": "ONE",
+      "sport": "Muay Thai",
+      "promotion": "ONE",
+      "eventName": "ONE Friday Fights 203",
+      "fighters": [
+        "Card",
+        "To be announced"
+      ],
+      "stakes": "Official ONE Championship card",
+      "startsAt": "2027-06-18T13:30:00.000Z",
+      "venue": "Lumpinee Stadium",
+      "location": "Bangkok",
+      "watch": {
+        "provider": "Live.ONE / ONE YouTube",
+        "access": "Free",
+        "href": "https://live.onefc.com/",
+        "note": "Official stream; regional availability may vary"
+      },
+      "detailsUrl": "https://www.onefc.com/events/one-friday-fights-203/",
+      "bouts": [
+        "Full card pending official announcement"
+      ]
+    },
+    {
+      "id": "auto-one-one-samurai-12-2027-06-19",
+      "source": "ONE",
+      "sport": "Kickboxing",
+      "promotion": "ONE",
+      "eventName": "ONE SAMURAI 12",
+      "fighters": [
+        "Card",
+        "To be announced"
+      ],
+      "stakes": "Official ONE Championship card",
+      "startsAt": "2027-06-19T08:30:00.000Z",
+      "venue": "Yokohama Buntai",
+      "location": "Yokohama",
+      "watch": {
+        "provider": "Live.ONE / U-NEXT",
+        "access": "Subscription",
+        "href": "https://live.onefc.com/",
+        "note": "Official stream; regional availability may vary"
+      },
+      "detailsUrl": "https://www.onefc.com/events/one-samurai-12/",
+      "bouts": [
+        "Full card pending official announcement"
+      ]
+    },
+    {
       "id": "auto-pfl-2024-cs-3-2027-06-22",
       "source": "PFL",
       "sport": "MMA",
@@ -1667,6 +1844,56 @@
       "detailsUrl": "https://pflmma.com/event/2024-cs-3",
       "bouts": [
         "Full matchups on the official PFL card"
+      ]
+    },
+    {
+      "id": "auto-one-the-inner-circle-64-2027-06-25",
+      "source": "ONE",
+      "sport": "MMA",
+      "promotion": "ONE",
+      "eventName": "The Inner Circle 64",
+      "fighters": [
+        "Card",
+        "To be announced"
+      ],
+      "stakes": "Official ONE Championship card",
+      "startsAt": "2027-06-25T11:30:00.000Z",
+      "venue": "Lumpinee Stadium",
+      "location": "Bangkok",
+      "watch": {
+        "provider": "Prime Video",
+        "access": "Included",
+        "href": "https://www.primevideo.com/",
+        "note": "Official stream; regional availability may vary"
+      },
+      "detailsUrl": "https://www.onefc.com/events/the-inner-circle-64/",
+      "bouts": [
+        "Full card pending official announcement"
+      ]
+    },
+    {
+      "id": "auto-one-one-friday-fights-204-2027-06-25",
+      "source": "ONE",
+      "sport": "Muay Thai",
+      "promotion": "ONE",
+      "eventName": "ONE Friday Fights 204",
+      "fighters": [
+        "Card",
+        "To be announced"
+      ],
+      "stakes": "Official ONE Championship card",
+      "startsAt": "2027-06-25T13:30:00.000Z",
+      "venue": "Lumpinee Stadium",
+      "location": "Bangkok",
+      "watch": {
+        "provider": "Live.ONE / ONE YouTube",
+        "access": "Free",
+        "href": "https://live.onefc.com/",
+        "note": "Official stream; regional availability may vary"
+      },
+      "detailsUrl": "https://www.onefc.com/events/one-friday-fights-204/",
+      "bouts": [
+        "Full card pending official announcement"
       ]
     }
   ]
