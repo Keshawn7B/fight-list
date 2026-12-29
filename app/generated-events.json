@@ -826,10 +826,10 @@
       "source": "UFC",
       "sport": "MMA",
       "promotion": "UFC",
-      "eventName": "UFC Fight Night: TBD vs TBD",
+      "eventName": "UFC Fight Night: Fiziev vs Ribovics",
       "fighters": [
-        "Card",
-        "To be announced"
+        "Fiziev",
+        "Ribovics"
       ],
       "stakes": "Official UFC event",
       "startsAt": "2027-02-28T01:00:00.000Z",
@@ -843,7 +843,7 @@
       },
       "detailsUrl": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
       "bouts": [
-        "Full card pending official announcement"
+        "Fiziev vs Ribovics"
       ]
     },
     {
