@@ -1,5 +1,5 @@
 {
-  "verifiedDate": "December 31, 2026",
+  "verifiedDate": "January 1, 2027",
   "events": [
     {
       "id": "auto-dwcs-dana-white-s-contender-series-season-10-week-10-2026-10-13",
@@ -24,31 +24,6 @@
       "detailsUrl": "https://www.ufc.com/dwcs",
       "bouts": [
         "Five bouts scheduled; official matchups to be announced"
-      ]
-    },
-    {
-      "id": "auto-ufc-bjj-ufc-bjj-14-tackett-vs-wojcik-fight-card-2026-12-04",
-      "source": "UFC BJJ",
-      "sport": "Jiu-Jitsu",
-      "promotion": "UFC BJJ",
-      "eventName": "UFC BJJ 14: Tackett vs Wojcik",
-      "fighters": [
-        "Tackett",
-        "Wojcik"
-      ],
-      "stakes": "Official UFC BJJ card",
-      "startsAt": "2026-12-04T01:00:00.000Z",
-      "venue": "Meta APEX",
-      "location": "Las Vegas, Nevada",
-      "watch": {
-        "provider": "UFC Fight Pass",
-        "access": "Subscription",
-        "href": "https://ufcfightpass.com/",
-        "note": "Streams live on UFC Fight Pass"
-      },
-      "detailsUrl": "https://www.ufc.com/news/ufc-bjj-14-tackett-vs-wojcik-fight-card",
-      "bouts": [
-        "Tackett vs Wojcik"
       ]
     },
     {
@@ -1899,6 +1874,231 @@
       "detailsUrl": "https://www.onefc.com/events/one-friday-fights-204/",
       "bouts": [
         "Full card pending official announcement"
+      ]
+    },
+    {
+      "id": "auto-ufc-ufc-fight-night-october-17-2026-2027-10-18",
+      "source": "UFC",
+      "sport": "MMA",
+      "promotion": "UFC",
+      "eventName": "UFC Fight Night: Buckley vs Malott",
+      "fighters": [
+        "Buckley",
+        "Malott"
+      ],
+      "stakes": "Official UFC event",
+      "startsAt": "2027-10-18T00:00:00.000Z",
+      "venue": "Rogers Place",
+      "location": "Edmonton, AB, Canada",
+      "watch": {
+        "provider": "Paramount+",
+        "access": "Subscription",
+        "href": "https://www.ufc.com/watch/schedule",
+        "note": "U.S. listing; availability varies by country"
+      },
+      "detailsUrl": "https://www.ufc.com/event/ufc-fight-night-october-17-2026",
+      "bouts": [
+        "Buckley vs Malott"
+      ]
+    },
+    {
+      "id": "auto-ufc-ufc-333-2027-10-24",
+      "source": "UFC",
+      "sport": "MMA",
+      "promotion": "UFC",
+      "eventName": "UFC 333: Volkanovski vs Evloev",
+      "fighters": [
+        "Volkanovski",
+        "Evloev"
+      ],
+      "stakes": "Official UFC event",
+      "startsAt": "2027-10-24T18:00:00.000Z",
+      "venue": "Etihad Arena",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "watch": {
+        "provider": "Paramount+",
+        "access": "Subscription",
+        "href": "https://www.ufc.com/watch/schedule",
+        "note": "U.S. listing; availability varies by country"
+      },
+      "detailsUrl": "https://www.ufc.com/event/ufc-333",
+      "bouts": [
+        "Volkanovski vs Evloev"
+      ]
+    },
+    {
+      "id": "auto-ufc-ufc-fight-night-october-31-2026-2027-11-01",
+      "source": "UFC",
+      "sport": "MMA",
+      "promotion": "UFC",
+      "eventName": "UFC Fight Night: Moicano vs Nolan",
+      "fighters": [
+        "Moicano",
+        "Nolan"
+      ],
+      "stakes": "Official UFC event",
+      "startsAt": "2027-11-01T00:00:00.000Z",
+      "venue": "Meta APEX",
+      "location": "Las Vegas, NV, United States",
+      "watch": {
+        "provider": "Paramount+",
+        "access": "Subscription",
+        "href": "https://www.ufc.com/watch/schedule",
+        "note": "U.S. listing; availability varies by country"
+      },
+      "detailsUrl": "https://www.ufc.com/event/ufc-fight-night-october-31-2026",
+      "bouts": [
+        "Moicano vs Nolan"
+      ]
+    },
+    {
+      "id": "auto-ufc-ufc-fight-night-november-07-2026-2027-11-08",
+      "source": "UFC",
+      "sport": "MMA",
+      "promotion": "UFC",
+      "eventName": "UFC Fight Night: Cortes Acosta vs Walker",
+      "fighters": [
+        "Cortes Acosta",
+        "Walker"
+      ],
+      "stakes": "Official UFC event",
+      "startsAt": "2027-11-08T01:00:00.000Z",
+      "venue": "Meta APEX",
+      "location": "Las Vegas, NV, United States",
+      "watch": {
+        "provider": "Paramount+",
+        "access": "Subscription",
+        "href": "https://www.ufc.com/watch/schedule",
+        "note": "U.S. listing; availability varies by country"
+      },
+      "detailsUrl": "https://www.ufc.com/event/ufc-fight-night-november-07-2026",
+      "bouts": [
+        "Cortes Acosta vs Walker"
+      ]
+    },
+    {
+      "id": "auto-ufc-ufc-334-2027-11-15",
+      "source": "UFC",
+      "sport": "MMA",
+      "promotion": "UFC",
+      "eventName": "UFC 334: Gane vs Hokit",
+      "fighters": [
+        "Gane",
+        "Hokit"
+      ],
+      "stakes": "Official UFC event",
+      "startsAt": "2027-11-15T02:00:00.000Z",
+      "venue": "Madison Square Garden",
+      "location": "New York, NY, United States",
+      "watch": {
+        "provider": "Paramount+",
+        "access": "Subscription",
+        "href": "https://www.ufc.com/watch/schedule",
+        "note": "U.S. listing; availability varies by country"
+      },
+      "detailsUrl": "https://www.ufc.com/event/ufc-334",
+      "bouts": [
+        "Gane vs Hokit"
+      ]
+    },
+    {
+      "id": "auto-ufc-ufc-fight-night-november-21-2026-2027-11-21",
+      "source": "UFC",
+      "sport": "MMA",
+      "promotion": "UFC",
+      "eventName": "UFC Fight Night: Prochazka vs Stirling",
+      "fighters": [
+        "Prochazka",
+        "Stirling"
+      ],
+      "stakes": "Official UFC event",
+      "startsAt": "2027-11-21T18:00:00.000Z",
+      "venue": "ABHA Arena",
+      "location": "Doha, Qatar",
+      "watch": {
+        "provider": "Paramount+",
+        "access": "Subscription",
+        "href": "https://www.ufc.com/watch/schedule",
+        "note": "U.S. listing; availability varies by country"
+      },
+      "detailsUrl": "https://www.ufc.com/event/ufc-fight-night-november-21-2026",
+      "bouts": [
+        "Prochazka vs Stirling"
+      ]
+    },
+    {
+      "id": "auto-ufc-bjj-ufc-bjj-14-tackett-vs-wojcik-fight-card-2027-12-04",
+      "source": "UFC BJJ",
+      "sport": "Jiu-Jitsu",
+      "promotion": "UFC BJJ",
+      "eventName": "UFC BJJ 14: Tackett vs Wojcik",
+      "fighters": [
+        "Tackett",
+        "Wojcik"
+      ],
+      "stakes": "Official UFC BJJ card",
+      "startsAt": "2027-12-04T01:00:00.000Z",
+      "venue": "Meta APEX",
+      "location": "Las Vegas, Nevada",
+      "watch": {
+        "provider": "UFC Fight Pass",
+        "access": "Subscription",
+        "href": "https://ufcfightpass.com/",
+        "note": "Streams live on UFC Fight Pass"
+      },
+      "detailsUrl": "https://www.ufc.com/news/ufc-bjj-14-tackett-vs-wojcik-fight-card",
+      "bouts": [
+        "Tackett vs Wojcik"
+      ]
+    },
+    {
+      "id": "auto-ufc-ufc-fight-night-december-05-2026-2027-12-05",
+      "source": "UFC",
+      "sport": "MMA",
+      "promotion": "UFC",
+      "eventName": "UFC Fight Night: Adesanya vs Kopylov",
+      "fighters": [
+        "Adesanya",
+        "Kopylov"
+      ],
+      "stakes": "Official UFC event",
+      "startsAt": "2027-12-05T18:00:00.000Z",
+      "venue": "The Venue",
+      "location": "Riyadh, Saudi Arabia",
+      "watch": {
+        "provider": "Paramount+",
+        "access": "Subscription",
+        "href": "https://www.ufc.com/watch/schedule",
+        "note": "U.S. listing; availability varies by country"
+      },
+      "detailsUrl": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
+      "bouts": [
+        "Adesanya vs Kopylov"
+      ]
+    },
+    {
+      "id": "auto-ufc-ufc-335-2027-12-13",
+      "source": "UFC",
+      "sport": "MMA",
+      "promotion": "UFC",
+      "eventName": "UFC 335: Oliveira vs Lopes",
+      "fighters": [
+        "Oliveira",
+        "Lopes"
+      ],
+      "stakes": "Official UFC event",
+      "startsAt": "2027-12-13T02:00:00.000Z",
+      "venue": "T-Mobile Arena",
+      "location": "Las Vegas, NV, United States",
+      "watch": {
+        "provider": "Paramount+",
+        "access": "Subscription",
+        "href": "https://www.ufc.com/watch/schedule",
+        "note": "U.S. listing; availability varies by country"
+      },
+      "detailsUrl": "https://www.ufc.com/event/ufc-335",
+      "bouts": [
+        "Oliveira vs Lopes"
       ]
     }
   ]
